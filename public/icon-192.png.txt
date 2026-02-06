@@ -1,0 +1,14 @@
+NOTE: This is a placeholder.
+
+To create actual PWA icons, you need to:
+1. Create a 192x192px PNG image with the TILTS logo
+2. Create a 512x512px PNG image with the TILTS logo
+3. Name them icon-192.png and icon-512.png
+4. Place them in the /public directory
+
+You can use tools like:
+- https://realfavicongenerator.net/
+- https://favicon.io/
+- Photoshop/Figma
+
+Delete this .txt file after creating the actual icons.
